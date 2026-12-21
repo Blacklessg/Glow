@@ -1,5 +1,7 @@
 name: Create Glow for Facebook app
 
+runs-on: self-hosted
+
 on:
   workflow_dispatch:
     inputs:
